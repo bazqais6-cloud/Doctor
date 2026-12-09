@@ -1,0 +1,75 @@
+{
+  "clinic": {
+    "nameEn": "Life Care Homeopathic Hospital & Research Centre",
+    "nameUr": "لائف کیئر ہومیوپیتھک ہسپتال اینڈ ریسرچ سینٹر",
+    "doctorEn": "Dr. Iftikhar Ahmad",
+    "doctorUr": "ڈاکٹر افتخار احمد",
+    "qualEn": "D.H.M.S – R.H.M.P. Islamabad",
+    "qualUr": "ڈی ایچ ایم ایس – آر ایچ ایم پی اسلام آباد",
+    "aboutEn": "Quality homeopathic healthcare for you and your family. Book an appointment online or message us on WhatsApp.",
+    "aboutUr": "آپ اور آپ کے خاندان کے لیے معیاری ہومیوپیتھک علاج۔ آن لائن اپائنٹمنٹ بک کریں یا واٹس ایپ پر پیغام بھیجیں۔",
+    "address": "Opposite Government Girls High School, Haji Baba, Mingora, Swat",
+    "phone": "+92 347 3453637",
+    "whatsapp": "923368553719",
+    "email": "",
+    "mapUrl": ""
+  },
+  "adminPin": "1234",
+  "announcements": [
+    "Free health checkup every week | ہر ہفتے مفت ابتدائی معائنہ"
+  ],
+  "timings": [
+    "Monday – Saturday | Add your timings here",
+    "Sunday | Closed"
+  ],
+  "slots": [
+    "9:00 AM", "10:00 AM", "11:00 AM", "12:00 PM",
+    "5:00 PM", "6:00 PM", "7:00 PM", "8:00 PM"
+  ],
+  "treatments": [
+    {
+      "id": "t1",
+      "titleEn": "Infertility",
+      "titleUr": "بانجھ پن",
+      "price": "",
+      "icon": "🤰",
+      "image": "",
+      "descEn": "Infertility is a condition in which a couple is unable to achieve pregnancy after 12 months of regular, unprotected intercourse. It can affect both men and women and may have several treatable causes.",
+      "descUr": "بانجھ پن وہ حالت ہے جس میں جوڑا 12 ماہ تک باقاعدہ، بغیر حفاظت کے ملاپ کے باوجود حمل نہیں ٹھہرا پاتا۔ اس کے کئی قابلِ علاج اسباب ہو سکتے ہیں۔",
+      "detailsEn": "",
+      "detailsUr": ""
+    },
+    {
+      "id": "t2",
+      "titleEn": "Anxiety",
+      "titleUr": "پریشانی اور بے چینی",
+      "price": "",
+      "icon": "🧠",
+      "image": "",
+      "descEn": "Anxiety is a common mental health condition that causes excessive worry, fear, nervousness or stress. With proper care and treatment, it can be managed.",
+      "descUr": "پریشانی ایک عام ذہنی صحت کی حالت ہے جس میں زیادہ فکر، خوف اور گھبراہٹ ہوتی ہے۔ مناسب علاج سے اسے کنٹرول کیا جا سکتا ہے۔",
+      "detailsEn": "",
+      "detailsUr": ""
+    },
+    {
+      "id": "t3",
+      "titleEn": "Diabetes",
+      "titleUr": "ذیابیطس",
+      "price": "",
+      "icon": "🩸",
+      "image": "",
+      "descEn": "Diabetes is a long-term condition in which blood sugar becomes too high. With proper treatment, healthy eating and regular monitoring, it can be managed effectively.",
+      "descUr": "ذیابیطس ایک طویل مدتی بیماری ہے جس میں خون میں شوگر کی سطح بڑھ جاتی ہے۔ علاج، صحت مند خوراک اور باقاعدہ نگرانی سے اسے مؤثر طریقے سے کنٹرول کیا جا سکتا ہے۔",
+      "detailsEn": "",
+      "detailsUr": ""
+    }
+  ],
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "tiktok": "",
+    "x": "",
+    "linkedin": ""
+  }
+}
