@@ -2,791 +2,451 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Life Care Homeopathic Hospital Mingora | Dr. Iftikhar Ahmad</title>
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0d9488">
+<meta name="theme-color" content="#0f766e">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Life Care Clinic">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link rel="canonical" href="https://bazqais6-cloud.github.io/Doctor/">
-<!-- Link preview (WhatsApp, Facebook, LinkedIn, Telegram) -->
+<meta name="description" content="Life Care Homeopathic Hospital, Mingora. Dr. Iftikhar Ahmad (D.H.M.S, R.H.M.P.) offers homeopathic treatment for infertility, PCOS, anxiety, diabetes and more. Book an appointment on WhatsApp.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Life Care Homeopathic Hospital">
-<meta property="og:title" content="Life Care Homeopathic Hospital Mingora | Dr. Iftikhar Ahmad">
-<meta property="og:description" content="Book an appointment with Dr. Iftikhar Ahmad (D.H.M.S, R.H.M.P.) in Mingora. Infertility, PCOS, anxiety, diabetes and more.">
+<meta property="og:title" content="Life Care Homeopathic Hospital – Dr Iftikhar Ahmad">
+<meta property="og:description" content="Book appointments and contact Dr Iftikhar Ahmad, D.H.M.S – R.H.M.P. Islamabad, on WhatsApp.">
+<meta property="og:image" content="https://bazqais6-cloud.github.io/Doctor/preview.png">
 <meta property="og:url" content="https://bazqais6-cloud.github.io/Doctor/">
-<meta property="og:image" content="https://bazqais6-cloud.github.io/Doctor/preview-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
-<!-- Twitter / X card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Life Care Homeopathic Hospital Mingora | Dr. Iftikhar Ahmad">
-<meta name="twitter:description" content="Book an appointment with Dr. Iftikhar Ahmad in Mingora. Infertility, PCOS, anxiety, diabetes and more.">
-<meta name="twitter:image" content="https://bazqais6-cloud.github.io/Doctor/preview-card.png">
-<!-- Structured data for Google -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  "name": "Life Care Homeopathic Hospital & Research Centre",
-  "alternateName": ["Life Care Homeopathic Hospital Mingora", "Dr Iftikhar Ahmad Homeopathic Clinic Mingora", "Life Care Homeopathic Mingora"],
-  "description": "Homeopathic clinic in Mingora led by Dr. Iftikhar Ahmad (D.H.M.S, R.H.M.P.). Treatment for infertility, PCOS and hormonal health, anxiety, diabetes and general consultation. Book an appointment online or on WhatsApp.",
-  "url": "https://bazqais6-cloud.github.io/Doctor/",
-  "logo": "https://bazqais6-cloud.github.io/Doctor/icon-512.png",
-  "image": "https://bazqais6-cloud.github.io/Doctor/preview-card.png",
-  "address": {"@type": "PostalAddress", "addressLocality": "Mingora", "addressRegion": "Khyber Pakhtunkhwa", "addressCountry": "PK"},
-  "areaServed": {"@type": "City", "name": "Mingora"},
-  "employee": {
-    "@type": "Physician",
-    "name": "Dr. Iftikhar Ahmad",
-    "honorificSuffix": "D.H.M.S, R.H.M.P.",
-    "medicalSpecialty": "Homeopathic",
-    "worksFor": {"@type": "MedicalClinic", "name": "Life Care Homeopathic Hospital & Research Centre"}
-  },
-  "availableService": [
-    {"@type": "MedicalTherapy", "name": "Infertility treatment"},
-    {"@type": "MedicalTherapy", "name": "PCOS and hormonal health treatment"},
-    {"@type": "MedicalTherapy", "name": "Anxiety treatment"},
-    {"@type": "MedicalTherapy", "name": "Diabetes care"}
-  ]
-}
-</script>
-<meta name="description" content="Life Care Homeopathic Hospital, Mingora. Dr. Iftikhar Ahmad (D.H.M.S, R.H.M.P.) offers homeopathic treatment for infertility, PCOS, anxiety, diabetes and more. Book an appointment on WhatsApp.">
-<script src="https://cdn.tailwindcss.com"></script>
+<meta name="twitter:image" content="https://bazqais6-cloud.github.io/Doctor/preview.png">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: 'Inter', system-ui, sans-serif; }
-  html[dir="rtl"] body, html[dir="rtl"] { font-family: 'Noto Nastaliq Urdu', 'Inter', serif; }
-  .card { background:#fff; border-radius:1rem; box-shadow:0 1px 3px rgba(0,0,0,.08); }
-  .btn { display:inline-block; padding:.6rem 1.1rem; border-radius:.6rem; font-weight:600; cursor:pointer; border:none; text-align:center; }
-  .btn-primary { background:#0d9488; color:#fff; }
-  .btn-primary:hover { background:#0f766e; }
-  .btn-wa { background:#25D366; color:#fff; }
-  .btn-wa:hover { background:#1ebe57; }
-  .btn-ghost { background:#e2e8f0; color:#1e293b; }
-  .btn-danger { background:#dc2626; color:#fff; }
-  input, textarea, select { width:100%; padding:.55rem .7rem; border:1px solid #cbd5e1; border-radius:.5rem; background:#fff; }
-  label { font-weight:600; font-size:.9rem; display:block; margin-bottom:.25rem; color:#334155; }
-  .field { margin-bottom:.8rem; }
-  .hidden-view { display:none !important; }
-  .fab { position:fixed; bottom:1.2rem; right:1.2rem; z-index:50; }
-  html[dir="rtl"] .fab { right:auto; left:1.2rem; }
-  img.photo { object-fit:cover; width:100%; height:100%; }
-  .toast { position:fixed; bottom:5rem; left:50%; transform:translateX(-50%); background:#0f172a; color:#fff; padding:.6rem 1rem; border-radius:.6rem; z-index:100; display:none; max-width:90%; }
+:root{--p:#0f766e;--p2:#14b8a6;--wa:#25d366;--bg:#f4f7f8;--card:#fff;--tx:#1e293b;--mu:#64748b;--bd:#e2e8f0;--danger:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,Tahoma,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55}
+body.ur{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",Tahoma,sans-serif;line-height:2}
+h1,h2,h3{line-height:1.3;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:1.5rem 0 .75rem}
+p{margin:.4rem 0}
+a{color:var(--p)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.mu{color:var(--mu);font-size:.92rem}
+header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--bd)}
+header.top .in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.brand b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{color:var(--mu);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.actions{display:flex;gap:8px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:10px;border:0;background:var(--p);color:#fff;text-decoration:none;font-weight:600;cursor:pointer;font-size:.95rem;font-family:inherit}
+.btn.sm{padding:7px 12px;font-size:.88rem}
+.btn.wa{background:var(--wa)}
+.btn.ghost{background:#eef2f5;color:var(--tx)}
+.btn.danger{background:var(--danger)}
+.btn:hover{filter:brightness(.95)}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,.06);padding:20px;margin-top:16px}
+.hero{background:linear-gradient(135deg,#ecfdf5,#fff);border:1px solid #d1fae5}
+.hero h1{font-size:1.7rem}
+.qual{color:var(--p);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.anns{display:grid;gap:8px}
+.ann{background:#fffbeb;border-inline-start:4px solid #f59e0b;padding:12px 14px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.tr{margin:0;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.tr img,.tr .ph{width:100%;height:160px;object-fit:cover;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ccfbf1,#e0f2fe);font-size:3.5rem}
+.pad{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pad p{color:#334155;font-size:.95rem}
+.price{color:var(--p);font-weight:700}
+details summary{cursor:pointer;color:var(--p);font-weight:600}
+.pad .btn{align-self:flex-start;margin-top:auto}
+.two{display:grid;grid-template-columns:1fr;gap:0}
+@media(min-width:800px){.two{grid-template-columns:1.2fr 1fr;gap:16px}.two .card{margin-top:16px}}
+.form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;width:100%;color:var(--tx)}
+textarea{min-height:80px;resize:vertical}
+.msg{margin-top:10px;padding:10px 12px;border-radius:10px;display:none}
+.msg.ok{display:block;background:#ecfdf5;color:#065f46}
+.msg.err{display:block;background:#fef2f2;color:#991b1b}
+.times{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.times li{padding:10px 12px;background:#f8fafc;border-radius:10px}
+.socials{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.soc{padding:8px 12px;border-radius:999px;background:#f1f5f9;text-decoration:none;color:var(--tx);font-weight:600;font-size:.9rem}
+#qr{display:flex;justify-content:center;margin:10px 0;min-height:200px}
+.center{text-align:center}
+.fab{position:fixed;inset-inline-end:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:30}
+footer{text-align:center;color:var(--mu);font-size:.85rem;padding:24px 16px 100px}
+footer a{color:var(--mu)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.tab{padding:8px 12px;border:1px solid var(--bd);background:#fff;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem}
+.tab.on{background:var(--p);color:#fff;border-color:var(--p)}
+.fields{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.fields{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+.tr-edit{border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:14px;display:grid;gap:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.thumb{max-width:160px;border-radius:10px}
+.login{max-width:380px;margin-inline:auto;display:grid;gap:10px}
+[hidden]{display:none!important}
 </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body>
 
-<!-- ================= PATIENT PORTAL ================= -->
-<div id="portal">
-  <div id="setupBanner" class="hidden bg-red-50 border-b border-red-300 text-red-800 text-sm p-3 text-center">
-    Setup needed: paste your Firebase settings into the FIREBASE_CONFIG block in this file. Until then, changes are not shared.
-  </div>
-  <header class="bg-white shadow-sm sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <img id="h-logo" class="w-12 h-12 rounded-lg object-cover hidden" alt="">
-        <div class="min-w-0">
-          <div id="h-clinic" class="font-bold text-teal-700 truncate text-lg"></div>
-          <div id="h-doctor" class="text-xs text-slate-500 truncate"></div>
-        </div>
-      </div>
-      <div class="flex items-center gap-2">
-        <button id="installBtn" class="btn btn-primary text-sm hidden" onclick="installApp()">📲 Install App</button>
-        <button id="langBtn" class="btn btn-ghost text-sm" onclick="toggleLang()">اردو</button>
-        <a id="h-wa" class="btn btn-wa text-sm" target="_blank" rel="noopener">WhatsApp</a>
-        <button class="btn btn-ghost text-sm" onclick="showAdminLogin()" title="Doctor login">⚙</button>
-      </div>
+<header class="top">
+  <div class="in">
+    <div class="brand">
+      <div class="logo" id="logo">DC</div>
+      <div><b id="brand"></b><small id="sub"></small></div>
     </div>
-  </header>
-
-  <main class="max-w-6xl mx-auto px-4 py-6 space-y-8">
-    <section class="card overflow-hidden md:flex">
-      <div class="md:w-1/2 h-56 md:h-auto bg-teal-100">
-        <img id="w-photo" class="photo hidden" alt="">
-      </div>
-      <div class="p-6 md:w-1/2 flex flex-col justify-center">
-        <h1 id="w-welcome" class="text-2xl font-bold text-teal-800 mb-2"></h1>
-        <p id="w-intro" class="text-slate-600 mb-4 whitespace-pre-line"></p>
-        <div class="flex flex-wrap gap-2">
-          <button class="btn btn-primary" onclick="goBook()" data-i18n="bookBtn">Book Appointment</button>
-          <a id="w-wa" class="btn btn-wa" target="_blank" rel="noopener" data-i18n="waBtn">Contact on WhatsApp</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="announcementsSec" class="hidden">
-      <h2 class="text-xl font-bold mb-3" data-i18n="announcements">Announcements</h2>
-      <div id="announcements" class="space-y-3"></div>
-    </section>
-
-    <section>
-      <h2 class="text-xl font-bold mb-3" data-i18n="services">Treatments & Services</h2>
-      <div id="catalog" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-    </section>
-
-    <section class="card p-6 md:flex gap-6">
-      <div class="md:w-1/3 mb-4 md:mb-0">
-        <div class="w-40 h-40 rounded-full overflow-hidden bg-teal-100 mx-auto">
-          <img id="d-photo" class="photo hidden" alt="">
-        </div>
-      </div>
-      <div class="md:w-2/3">
-        <h2 class="text-xl font-bold mb-1" data-i18n="aboutDoctor">About the Doctor</h2>
-        <div id="d-name" class="font-semibold text-teal-700"></div>
-        <div id="d-quals" class="text-sm text-slate-600 mb-2"></div>
-        <div id="d-spec" class="text-sm mb-2"></div>
-        <div id="d-exp" class="text-sm mb-2"></div>
-        <p id="d-intro" class="text-slate-700 whitespace-pre-line"></p>
-        <div id="d-gallery" class="grid grid-cols-3 gap-2 mt-4"></div>
-      </div>
-    </section>
-
-    <section class="card p-6 grid md:grid-cols-2 gap-6">
-      <div>
-        <h2 class="text-xl font-bold mb-2" data-i18n="clinicInfo">Clinic Information</h2>
-        <div id="c-address" class="mb-2 whitespace-pre-line"></div>
-        <div class="mb-2"><span class="font-semibold" data-i18n="phone">Phone</span>: <a id="c-phone" class="text-teal-700"></a></div>
-        <a id="c-map" class="btn btn-ghost text-sm" target="_blank" rel="noopener" data-i18n="openMap">Open in Google Maps</a>
-      </div>
-      <div>
-        <h3 class="font-bold mb-2" data-i18n="hours">Opening Hours</h3>
-        <div id="c-hours" class="text-sm space-y-1"></div>
-      </div>
-    </section>
-
-    <section id="book" class="card p-6">
-      <h2 class="text-xl font-bold mb-1" data-i18n="bookTitle">Request an Appointment</h2>
-      <p class="text-sm text-slate-500 mb-4" data-i18n="bookNote">Your request is not confirmed yet. The doctor will confirm through WhatsApp.</p>
-      <form id="bookForm" class="grid md:grid-cols-2 gap-x-4" onsubmit="submitBooking(event)">
-        <div class="field"><label data-i18n="fName">Patient name</label><input name="name" required></div>
-        <div class="field"><label data-i18n="fPhone">Mobile number</label><input name="phone" type="tel" required></div>
-        <div class="field"><label data-i18n="fDate">Preferred date</label><input name="date" type="date" required></div>
-        <div class="field"><label data-i18n="fTime">Preferred time</label><input name="time" type="time" required></div>
-        <div class="field md:col-span-2"><label data-i18n="fTreatment">Treatment / consultation</label><select name="treatment" id="bookTreatment"></select></div>
-        <div class="field md:col-span-2"><label data-i18n="fMsg">Message (optional)</label><textarea name="msg" rows="3"></textarea></div>
-        <div class="md:col-span-2"><button class="btn btn-primary w-full" type="submit" data-i18n="sendReq">Send Request via WhatsApp</button></div>
-      </form>
-      <div id="bookConfirm" class="hidden mt-4 p-4 rounded-lg bg-amber-50 border border-amber-300 text-amber-900 text-sm" data-i18n="bookConfirm">
-        Your request has been prepared. Please send it on WhatsApp. Your appointment is confirmed only when the doctor replies.
-      </div>
-    </section>
-
-    <section class="card p-6">
-      <h2 class="text-xl font-bold mb-2" data-i18n="shareTitle">Sharing Reports & Prescriptions</h2>
-      <p class="text-sm text-slate-600" data-i18n="shareText">Open WhatsApp using the button below, then tap the attachment (📎) icon in the chat to send photos, PDFs, or reports. The website cannot send files for you.</p>
-    </section>
-
-    <section class="card p-6 text-center">
-      <h2 class="text-xl font-bold mb-3" data-i18n="qrTitle">Scan to open this clinic page</h2>
-      <div id="qrBox" class="inline-block bg-white p-3"></div>
-      <div id="qrName" class="font-semibold mt-2"></div>
-      <div class="mt-3 flex justify-center gap-2 flex-wrap">
-        <button class="btn btn-primary" onclick="downloadQR()" data-i18n="dlQR">Download QR</button>
-        <button class="btn btn-ghost" onclick="printQR()" data-i18n="prQR">Print QR</button>
-      </div>
-    </section>
-
-    <footer class="text-center text-sm text-slate-500 pb-24">
-      <div id="socials" class="flex justify-center gap-3 flex-wrap mb-3"></div>
-      <div id="f-clinic"></div>
-    </footer>
-  </main>
-
-  <a id="fabWa" class="fab btn btn-wa rounded-full shadow-lg px-5 py-3" target="_blank" rel="noopener">💬 WhatsApp</a>
-</div>
-
-<!-- ================= ADMIN LOGIN ================= -->
-<div id="adminLogin" class="hidden-view min-h-screen flex items-center justify-center p-4">
-  <div class="card p-6 w-full max-w-sm">
-    <h2 class="text-xl font-bold mb-3" data-i18n="adminLogin">Doctor Login</h2>
-    <div class="field"><label>Email</label><input id="a_email" type="email" autocomplete="username"></div>
-    <div class="field"><label>Password</label><input id="a_pw" type="password" autocomplete="current-password"></div>
-    <div class="flex gap-2">
-      <button class="btn btn-primary flex-1" onclick="adminLogin()">Login</button>
-      <button class="btn btn-ghost" onclick="showPortal()">Back</button>
+    <div class="actions">
+      <button class="btn ghost sm" id="langBtn" type="button"></button>
+      <a class="btn wa sm" id="waTop" target="_blank" rel="noopener"></a>
+      <button class="btn sm" id="installBtn" type="button" onclick="installApp()" hidden>📲 Install App</button>
     </div>
-    <p class="text-xs text-slate-500 mt-3">Only the doctor's account can log in. Accounts are created in the Firebase console (see setup guide).</p>
   </div>
-</div>
+</header>
 
-<!-- ================= ADMIN PANEL ================= -->
-<div id="admin" class="hidden-view">
-  <header class="bg-teal-700 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
-      <div class="font-bold">Doctor Admin Panel</div>
-      <div class="flex gap-2">
-        <button class="btn btn-ghost text-sm" onclick="showPortal()">View Website</button>
-        <button class="btn btn-danger text-sm" onclick="adminLogout()">Logout</button>
-      </div>
-    </div>
-  </header>
-  <div class="max-w-5xl mx-auto px-4 py-6 grid md:grid-cols-4 gap-6">
-    <nav class="md:col-span-1 flex md:flex-col gap-2 overflow-x-auto" id="adminNav"></nav>
-    <div class="md:col-span-3 space-y-4" id="adminBody"></div>
-  </div>
-</div>
+<main class="wrap" id="portal">
+  <div id="app"></div>
+  <div class="msg" id="iosHelp" style="display:none">To install on iPhone: tap the <b>Share</b> button in Safari, then <b>Add to Home Screen</b>.</div>
+  <section class="card center" id="qrSec">
+    <h2 id="qrT"></h2>
+    <div id="qr"></div>
+    <button class="btn ghost sm" id="qrDl" type="button"></button>
+  </section>
+</main>
 
-<div id="toast" class="toast"></div>
+<div class="wrap" id="adminRoot" hidden style="padding-top:16px"></div>
+
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<footer>
+  <div id="footTxt"></div>
+  <p><a href="#admin">Admin</a></p>
+</footer>
 
 <script>
-/* ==================== FIREBASE SETTINGS (paste yours here) ==================== */
-const FIREBASE_CONFIG = {
-  apiKey: "AIzaSyDy2BrH7WikjqvfmPM8ZDePloq0hXuYom4",
-  authDomain: "doctor-h-clinic.firebaseapp.com",
-  databaseURL: "https://doctor-h-clinic-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "doctor-h-clinic",
-  storageBucket: "doctor-h-clinic.firebasestorage.app",
-  messagingSenderId: "604857583783",
-  appId: "1:604857583783:web:1b99f65592c9b957b9f382"
-};
-const CONFIGURED = !FIREBASE_CONFIG.apiKey.startsWith("PASTE_") && !!FIREBASE_CONFIG.databaseURL && !FIREBASE_CONFIG.databaseURL.startsWith("PASTE_");
-
-let db = null, auth = null;
-if (CONFIGURED) {
-  firebase.initializeApp(FIREBASE_CONFIG);
-  db = firebase.database();
-  auth = firebase.auth();
-}
-
-/* ==================== DATA & DEFAULTS ==================== */
-const DEFAULT_DATA = {
-  lang: 'en',
-  clinic: {
-    name: 'Doctor Clinic', logo: '', address: '123 Main Street, City',
-    phone: '+92 300 0000000', whatsapp: '923000000000', mapLink: 'https://maps.google.com/?q=clinic',
-    hours: [
-      { day: 'Monday', open: '09:00', close: '17:00', closed: false },
-      { day: 'Tuesday', open: '09:00', close: '17:00', closed: false },
-      { day: 'Wednesday', open: '09:00', close: '17:00', closed: false },
-      { day: 'Thursday', open: '09:00', close: '17:00', closed: false },
-      { day: 'Friday', open: '14:00', close: '20:00', closed: false },
-      { day: 'Saturday', open: '09:00', close: '13:00', closed: false },
-      { day: 'Sunday', open: '', close: '', closed: true }
-    ],
-    siteUrl: ''
-  },
-  doctor: { name: 'Dr. Full Name', quals: 'MBBS, FCPS', spec: 'General Physician', exp: '15 years experience', intro: '', photo: '', gallery: [] },
-  welcome: { title: 'Welcome to our clinic', intro: '', photo: '' },
-  treatments: [],
-  announcements: [],
-  socials: { facebook: '', instagram: '', youtube: '', tiktok: '', website: '', other: '' }
+const DEFAULT = {
+  clinic:{nameEn:"Doctor Clinic",nameUr:"ڈاکٹر کلینک",doctorEn:"Dr. Your Name",doctorUr:"ڈاکٹر آپ کا نام",qualEn:"",qualUr:"",aboutEn:"",aboutUr:"",address:"",phone:"",whatsapp:"",email:"",mapUrl:""},
+  adminPin:"1234", announcements:[], timings:[], slots:["10:00 AM","11:00 AM","6:00 PM","7:00 PM"], treatments:[],
+  social:{facebook:"",instagram:"",youtube:"",tiktok:"",x:"",linkedin:""}
 };
 
-const I18N = {
-  en: {
-    bookBtn: 'Book Appointment', waBtn: 'Contact on WhatsApp', announcements: 'Announcements',
-    services: 'Treatments & Services', aboutDoctor: 'About the Doctor', clinicInfo: 'Clinic Information',
-    phone: 'Phone', openMap: 'Open in Google Maps', hours: 'Opening Hours', bookTitle: 'Request an Appointment',
-    bookNote: 'Your request is not confirmed yet. The doctor will confirm through WhatsApp.',
-    fName: 'Patient name', fPhone: 'Mobile number', fDate: 'Preferred date', fTime: 'Preferred time',
-    fTreatment: 'Treatment / consultation', fMsg: 'Message (optional)', sendReq: 'Send Request via WhatsApp',
-    bookConfirm: 'Your request has been prepared. Please send it on WhatsApp. Your appointment is confirmed only when the doctor replies.',
-    shareTitle: 'Sharing Reports & Prescriptions',
-    shareText: 'Open WhatsApp using the button below, then tap the attachment (📎) icon in the chat to send photos, PDFs, or reports. The website cannot send files for you.',
-    qrTitle: 'Scan to open this clinic page', dlQR: 'Download QR', prQR: 'Print QR', adminLogin: 'Doctor Login',
-    viewDetails: 'Details', fee: 'Fee', bookFor: 'Book for this', other: 'Other', closed: 'Closed'
-  },
-  ur: {
-    bookBtn: 'اپائنٹمنٹ بک کریں', waBtn: 'واٹس ایپ پر رابطہ کریں', announcements: 'اعلانات',
-    services: 'علاج اور خدمات', aboutDoctor: 'ڈاکٹر کے بارے میں', clinicInfo: 'کلینک کی معلومات',
-    phone: 'فون', openMap: 'گوگل میپ پر دیکھیں', hours: 'کھلنے کے اوقات', bookTitle: 'اپائنٹمنٹ کی درخواست',
-    bookNote: 'آپ کی درخواست ابھی تصدیق شدہ نہیں ہے۔ ڈاکٹر واٹس ایپ کے ذریعے تصدیق کریں گے۔',
-    fName: 'مریض کا نام', fPhone: 'موبائل نمبر', fDate: 'پسندیدہ تاریخ', fTime: 'پسندیدہ وقت',
-    fTreatment: 'علاج / مشاورت', fMsg: 'پیغام (اختیاری)', sendReq: 'واٹس ایپ پر درخواست بھیجیں',
-    bookConfirm: 'آپ کی درخواست تیار ہے۔ براہ کرم واٹس ایپ پر بھیجیں۔ ڈاکٹر کا جواب آنے کے بعد ہی اپائنٹمنٹ کنفرم ہوگی۔',
-    shareTitle: 'رپورٹس اور نسخے بھیجنا',
-    shareText: 'نیچے دیے گئے بٹن سے واٹس ایپ کھولیں، پھر 📎 آئیکن دبا کر تصاویر، PDF یا رپورٹس بھیجیں۔ ویب سائٹ آپ کی طرف سے فائل نہیں بھیج سکتی۔',
-    qrTitle: 'اس کلینک کا صفحہ کھولنے کے لیے اسکین کریں', dlQR: 'QR ڈاؤن لوڈ کریں', prQR: 'QR پرنٹ کریں', adminLogin: 'ڈاکٹر لاگ اِن',
-    viewDetails: 'تفصیل', fee: 'فیس', bookFor: 'اس کے لیے بک کریں', other: 'دیگر', closed: 'بند'
-  }
+const I = {
+  en:{book:"Book Appointment",wa:"WhatsApp",svc:"Treatments & Services",timing:"Clinic Timings",ann:"Announcements",book2:"Book an Appointment",contact:"Contact & Location",qr:"Scan to open this page",dl:"Download QR code",name:"Full name",phone:"Phone number",date:"Preferred date",time:"Preferred time",reason:"Reason for consultation",send:"Send request on WhatsApp",details:"Details",ok:"Your request is ready in WhatsApp. Press Send there and the clinic will confirm your appointment.",err:"Please fill all fields with a valid phone number.",addr:"Address",phoneL:"Phone",email:"Email",map:"Open in Maps",fab:"Chat on WhatsApp",price:"Fee",pickTime:"Choose a time",lang:"اردو"},
+  ur:{book:"اپائنٹمنٹ بک کریں",wa:"واٹس ایپ",svc:"علاج اور خدمات",timing:"کلینک کے اوقات",ann:"اعلانات",book2:"اپائنٹمنٹ بک کریں",contact:"رابطہ اور مقام",qr:"یہ صفحہ کھولنے کے لیے اسکین کریں",dl:"QR کوڈ ڈاؤن لوڈ کریں",name:"مکمل نام",phone:"فون نمبر",date:"پسندیدہ تاریخ",time:"پسندیدہ وقت",reason:"مشورے کی وجہ",send:"واٹس ایپ پر درخواست بھیجیں",details:"تفصیل",ok:"آپ کی درخواست واٹس ایپ میں تیار ہے۔ وہاں Send دبائیں، کلینک اپائنٹمنٹ کی تصدیق کرے گا۔",err:"براہ کرم تمام خانے درست فون نمبر کے ساتھ پُر کریں۔",addr:"پتہ",phoneL:"فون",email:"ای میل",map:"نقشے پر دیکھیں",fab:"واٹس ایپ پر بات کریں",price:"فیس",pickTime:"وقت منتخب کریں",lang:"English"}
 };
 
-let data = structuredClone(DEFAULT_DATA);
-data.appointments = [];
-let lang = localStorage.getItem('lang') || 'en';
-let adminSection = 'clinic';
-let apptRef = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function t(k) { return (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k; }
-function v(id) { return document.getElementById(id).value.trim(); }
-function toast(msg) {
-  const el = document.getElementById('toast');
-  el.textContent = msg; el.style.display = 'block';
-  clearTimeout(window._tt); window._tt = setTimeout(() => el.style.display = 'none', 2500);
-}
-function waLink(text) {
-  const num = (data.clinic.whatsapp || '').replace(/[^0-9]/g, '');
-  return 'https://wa.me/' + num + '?text=' + encodeURIComponent(text);
-}
-function siteUrl() { return data.clinic.siteUrl || window.location.href.split('#')[0].split('?')[0]; }
-function isDoctor() { return !!(auth && auth.currentUser); }
+let pub, draft, lang = localStorage.getItem("clinic_lang") || "en";
+let authed = false, tab = "clinic";
 
-/* Save only public content (never appointments). Only the signed-in doctor can write. */
-function saveData(msg) {
-  if (!CONFIGURED) return toast('Firebase not set up yet. See the setup guide.');
-  const site = Object.assign({}, data);
-  delete site.appointments;
-  db.ref('site').set(site)
-    .then(() => toast(msg || 'Saved'))
-    .catch(() => toast('Not saved. Please log in as the doctor.'));
+/* ---------- data ---------- */
+async function boot(){
+  try{
+    const r = await fetch("data.json?v=" + Date.now(), {cache:"no-store"});
+    pub = r.ok ? {...structuredClone(DEFAULT), ...(await r.json())} : structuredClone(DEFAULT);
+  }catch(e){ pub = structuredClone(DEFAULT); }
+  try{
+    const d = localStorage.getItem("clinic_draft");
+    draft = d ? {...structuredClone(DEFAULT), ...JSON.parse(d)} : structuredClone(pub);
+  }catch(e){ draft = structuredClone(pub); }
+  makeQR();
+  render();
+  route();
 }
+// Patients see published data. Add ?preview to the address to see the draft.
+const P = () => new URLSearchParams(location.search).has("preview") ? draft : pub;
+const saveDraft = () => { try{ localStorage.setItem("clinic_draft", JSON.stringify(draft)); }catch(e){} };
+const L = (o, base) => (lang === "ur" && o[base + "Ur"]) ? o[base + "Ur"] : (o[base + "En"] || "");
+const waLink = text => {
+  const n = (P().clinic.whatsapp || "").replace(/\D/g, "");
+  return "https://wa.me/" + n + (text ? "?text=" + encodeURIComponent(text) : "");
+};
 
-/* ==================== LANGUAGE ==================== */
-function applyLang() {
+/* ---------- patient portal ---------- */
+function render(){
+  const d = P(), c = d.clinic, tt = I[lang];
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
-  document.getElementById('langBtn').textContent = lang === 'ur' ? 'English' : 'اردو';
-  document.querySelectorAll('[data-i18n]').forEach(el => el.textContent = t(el.dataset.i18n));
-}
-function toggleLang() {
-  lang = lang === 'en' ? 'ur' : 'en';
-  localStorage.setItem('lang', lang);
-  applyLang(); renderPortal();
-}
+  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+  document.body.classList.toggle("ur", lang === "ur");
+  $("#brand").textContent = L(c, "name");
+  $("#sub").textContent = L(c, "doctor");
+  $("#logo").textContent = (c.nameEn || "DC").split(" ").map(w => w[0] || "").join("").slice(0, 3).toUpperCase();
+  $("#langBtn").textContent = tt.lang;
+  $("#waTop").href = waLink(); $("#waTop").textContent = tt.wa;
+  $("#fab").href = waLink(); $("#fab").title = tt.fab;
+  $("#qrT").textContent = tt.qr; $("#qrDl").textContent = tt.dl;
+  $("#footTxt").textContent = "© " + new Date().getFullYear() + " " + L(c, "name");
 
-/* ==================== PORTAL RENDER ==================== */
-function renderPortal() {
-  const c = data.clinic, d = data.doctor, w = data.welcome;
-  document.getElementById('h-clinic').textContent = c.name;
-  document.getElementById('h-doctor').textContent = d.name + (d.quals ? ' — ' + d.quals : '');
-  const logo = document.getElementById('h-logo');
-  if (c.logo) { logo.src = c.logo; logo.classList.remove('hidden'); } else logo.classList.add('hidden');
+  const anns = d.announcements.map(a => { const p = a.split("|"); return (lang === "ur" ? (p[1] || p[0]) : p[0]).trim(); });
+  const socials = Object.entries(d.social || {}).filter(([k, v]) => v);
+  const names = {facebook:"Facebook",instagram:"Instagram",youtube:"YouTube",tiktok:"TikTok",x:"X",linkedin:"LinkedIn"};
+  const slots = d.slots.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+  const tel = (c.phone || "").replace(/\s/g, "");
 
-  const wa = waLink('Hello, I would like to contact ' + c.name + '.');
-  ['h-wa', 'w-wa', 'fabWa'].forEach(id => document.getElementById(id).href = wa);
-
-  document.getElementById('w-welcome').textContent = w.title;
-  document.getElementById('w-intro').textContent = w.intro;
-  const wp = document.getElementById('w-photo');
-  if (w.photo) { wp.src = w.photo; wp.classList.remove('hidden'); } else wp.classList.add('hidden');
-
-  const ann = (data.announcements || []).filter(a => a.text);
-  document.getElementById('announcementsSec').classList.toggle('hidden', ann.length === 0);
-  document.getElementById('announcements').innerHTML = ann.map(a =>
-    `<div class="card p-4 border-l-4 border-amber-400">${a.date ? `<div class="text-xs text-slate-500">${esc(a.date)}</div>` : ''}<div>${esc(a.text)}</div></div>`).join('');
-
-  document.getElementById('catalog').innerHTML = (data.treatments || []).map(tr => `
-    <div class="card overflow-hidden flex flex-col">
-      <div class="h-40 bg-teal-50">${tr.image ? `<img class="photo" src="${esc(tr.image)}" alt="">` : ''}</div>
-      <div class="p-4 flex flex-col flex-1">
-        <h3 class="font-bold text-lg">${esc(tr.name)}</h3>
-        <p class="text-sm text-slate-600 mb-2">${esc(tr.desc)}</p>
-        <details class="text-sm text-slate-700 mb-2"><summary class="cursor-pointer text-teal-700">${t('viewDetails')}</summary><p class="mt-1 whitespace-pre-line">${esc(tr.detail)}</p></details>
-        ${tr.fee ? `<div class="text-sm font-semibold mb-3">${t('fee')}: ${esc(tr.fee)}</div>` : '<div class="mb-3"></div>'}
-        <button class="btn btn-primary mt-auto" onclick="goBook('${esc(tr.name)}')">${t('bookFor')}</button>
+  $("#app").innerHTML = `
+    <section class="card hero">
+      <h1>${esc(L(c, "doctor"))}</h1>
+      <p class="qual">${esc(L(c, "qual"))}</p>
+      <p>${esc(L(c, "about"))}</p>
+      <div class="btns">
+        <a class="btn" href="#book">${tt.book}</a>
+        <a class="btn wa" target="_blank" rel="noopener" href="${waLink()}">${tt.wa}</a>
+        ${tel ? `<a class="btn ghost" href="tel:${esc(tel)}">📞 ${esc(c.phone)}</a>` : ""}
       </div>
-    </div>`).join('');
+    </section>
 
-  const sel = document.getElementById('bookTreatment');
-  const prev = sel.value;
-  sel.innerHTML = (data.treatments || []).map(tr => `<option>${esc(tr.name)}</option>`).join('') + `<option>${t('other')}</option>`;
-  if (prev) sel.value = prev;
+    ${anns.length ? `<h2>${tt.ann}</h2><div class="anns">${anns.map(a => `<div class="ann">${esc(a)}</div>`).join("")}</div>` : ""}
 
-  document.getElementById('d-name').textContent = d.name;
-  document.getElementById('d-quals').textContent = d.quals;
-  document.getElementById('d-spec').textContent = d.spec ? (lang === 'ur' ? 'خصوصیت: ' : 'Specialization: ') + d.spec : '';
-  document.getElementById('d-exp').textContent = d.exp ? (lang === 'ur' ? 'تجربہ: ' : 'Experience: ') + d.exp : '';
-  document.getElementById('d-intro').textContent = d.intro;
-  const dp = document.getElementById('d-photo');
-  if (d.photo) { dp.src = d.photo; dp.classList.remove('hidden'); } else dp.classList.add('hidden');
-  document.getElementById('d-gallery').innerHTML = (d.gallery || []).map(g => `<div class="h-24 rounded overflow-hidden"><img class="photo" src="${esc(g)}" alt=""></div>`).join('');
+    <h2>${tt.svc}</h2>
+    <div class="grid">
+      ${d.treatments.map(x => `
+        <article class="card tr">
+          ${x.image ? `<img src="${esc(x.image)}" alt="">` : `<div class="ph">${esc(x.icon || "🩺")}</div>`}
+          <div class="pad">
+            <h3>${esc(L(x, "title"))}</h3>
+            ${x.price ? `<div class="price">${tt.price}: ${esc(x.price)}</div>` : ""}
+            <p>${esc(L(x, "desc"))}</p>
+            ${L(x, "details") ? `<details><summary>${tt.details}</summary><p>${esc(L(x, "details"))}</p></details>` : ""}
+            <a class="btn sm" href="#book" data-svc="${esc(L(x, "title"))}">${tt.book}</a>
+          </div>
+        </article>`).join("")}
+    </div>
 
-  document.getElementById('c-address').textContent = c.address;
-  const ph = document.getElementById('c-phone'); ph.textContent = c.phone; ph.href = 'tel:' + c.phone.replace(/\s/g, '');
-  document.getElementById('c-map').href = c.mapLink;
-  document.getElementById('c-hours').innerHTML = c.hours.map(h => `
-    <div class="flex justify-between border-b border-slate-100 py-1"><span>${esc(h.day)}</span>
-    <span>${h.closed ? t('closed') : esc(h.open) + ' – ' + esc(h.close)}</span></div>`).join('');
+    <div class="two">
+      <section class="card" id="book">
+        <h2>${tt.book2}</h2>
+        <form class="form" id="bookForm" novalidate>
+          <label>${tt.name}<input id="bName" autocomplete="name"></label>
+          <label>${tt.phone}<input id="bPhone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+          <label>${tt.date}<input id="bDate" type="date"></label>
+          <label>${tt.time}<select id="bTime"><option value="">${tt.pickTime}</option>${slots}</select></label>
+          <label>${tt.reason}<input id="bReason"></label>
+          <button class="btn wa" type="submit">${tt.send}</button>
+        </form>
+        <div id="bookMsg" class="msg"></div>
+      </section>
 
-  const s = data.socials || {};
-  const icons = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['youtube', 'YouTube'], ['tiktok', 'TikTok'], ['website', 'Website'], ['other', 'Link']];
-  document.getElementById('socials').innerHTML = icons.filter(([k]) => s[k])
-    .map(([k, n]) => `<a class="btn btn-ghost text-sm" href="${esc(s[k])}" target="_blank" rel="noopener">${n}</a>`).join('');
-  document.getElementById('f-clinic').textContent = '© ' + new Date().getFullYear() + ' ' + c.name;
+      <section class="card">
+        <h2>${tt.timing}</h2>
+        <ul class="times">
+          ${d.timings.map(x => { const p = x.split("|"); return `<li><b>${esc(p[0].trim())}</b>${p[1] ? `<br>${esc(p[1].trim())}` : ""}</li>`; }).join("")}
+        </ul>
+      </section>
+    </div>
 
-  renderQR();
+    <section class="card">
+      <h2>${tt.contact}</h2>
+      ${c.address ? `<p><b>${tt.addr}:</b> ${esc(c.address)}</p>` : ""}
+      ${tel ? `<p><b>${tt.phoneL}:</b> <a href="tel:${esc(tel)}">${esc(c.phone)}</a></p>` : ""}
+      ${c.email ? `<p><b>${tt.email}:</b> <a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>` : ""}
+      ${c.mapUrl ? `<p><a class="btn ghost sm" target="_blank" rel="noopener" href="${esc(c.mapUrl)}">📍 ${tt.map}</a></p>` : ""}
+      ${socials.length ? `<div class="socials">${socials.map(([k, v]) => `<a class="soc" target="_blank" rel="noopener" href="${esc(v)}">${names[k] || esc(k)}</a>`).join("")}</div>` : ""}
+    </section>`;
+
+  $("#bDate").min = new Date().toLocaleDateString("en-CA");
+  $("#bookForm").addEventListener("submit", onBook);
 }
 
-function goBook(treatment) {
-  if (treatment) {
-    const sel = document.getElementById('bookTreatment');
-    [...sel.options].forEach(o => { if (o.value === treatment) sel.value = treatment; });
-  }
-  document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
-}
-
-/* ==================== BOOKING (anyone can send; only doctor can read) ==================== */
-function submitBooking(e) {
+function onBook(e){
   e.preventDefault();
-  const f = e.target;
-  const rec = {
-    name: f.name.value.trim(), phone: f.phone.value.trim(), date: f.date.value, time: f.time.value,
-    treatment: f.treatment.value, msg: f.msg.value.trim(), status: 'requested', created: new Date().toISOString()
-  };
-  if (db) db.ref('appointments').push(rec).catch(() => {});
-  document.getElementById('bookConfirm').classList.remove('hidden');
-  const text = `Appointment Request
-Clinic: ${data.clinic.name}
-Name: ${rec.name}
-Mobile: ${rec.phone}
-Preferred date: ${rec.date}
-Preferred time: ${rec.time}
-Treatment/Consultation: ${rec.treatment}
-Message: ${rec.msg || '-'}
-
-Please confirm my appointment. Thank you.`;
-  window.open(waLink(text), '_blank', 'noopener');
-  f.reset();
-}
-
-/* ==================== QR ==================== */
-function renderQR() {
-  const box = document.getElementById('qrBox');
-  box.innerHTML = '';
-  document.getElementById('qrName').textContent = data.clinic.name;
-  if (typeof QRCode === 'undefined') { box.textContent = 'QR unavailable offline'; return; }
-  new QRCode(box, { text: siteUrl(), width: 180, height: 180, correctLevel: QRCode.CorrectLevel.M });
-}
-function qrDataUrl() {
-  const img = document.querySelector('#qrBox img'), cvs = document.querySelector('#qrBox canvas');
-  if (cvs) return cvs.toDataURL('image/png');
-  return img ? img.src : null;
-}
-function downloadQR() {
-  const url = qrDataUrl(); if (!url) return toast('QR not ready');
-  const a = document.createElement('a'); a.href = url; a.download = (data.clinic.name || 'clinic') + '-QR.png'; a.click();
-}
-function printQR() {
-  const url = qrDataUrl(); if (!url) return toast('QR not ready');
-  const w = window.open('', '_blank');
-  w.document.write(`<html><body style="text-align:center;font-family:sans-serif;padding:40px"><img src="${url}" style="width:300px"><h2>${esc(data.clinic.name)}</h2><p>${esc(siteUrl())}</p><script>window.onload=()=>print()<\/script></body></html>`);
-  w.document.close();
-}
-
-/* ==================== VIEWS & LOGIN ==================== */
-function showPortal() {
-  document.getElementById('portal').classList.remove('hidden-view');
-  document.getElementById('admin').classList.add('hidden-view');
-  document.getElementById('adminLogin').classList.add('hidden-view');
-  window.scrollTo(0, 0);
-}
-function showAdminLogin() {
-  if (isDoctor()) return showAdmin(adminSection);
-  document.getElementById('portal').classList.add('hidden-view');
-  document.getElementById('admin').classList.add('hidden-view');
-  document.getElementById('adminLogin').classList.remove('hidden-view');
-  document.getElementById('a_pw').value = '';
-}
-async function adminLogin() {
-  if (!CONFIGURED) return toast('Firebase not set up yet.');
-  try {
-    await auth.signInWithEmailAndPassword(v('a_email'), document.getElementById('a_pw').value);
-    showAdmin('clinic');
-  } catch (e) {
-    toast('Login failed. Check email and password.');
+  const tt = I[lang], msg = $("#bookMsg");
+  const name = $("#bName").value.trim(), phone = $("#bPhone").value.trim();
+  const date = $("#bDate").value, time = $("#bTime").value, reason = $("#bReason").value.trim();
+  if(!name || !/^\+?[\d\s-]{7,}$/.test(phone) || !date || !time || !reason){
+    msg.className = "msg err"; msg.textContent = tt.err; return;
   }
-}
-function adminLogout() {
-  if (auth) auth.signOut();
-  if (apptRef) { apptRef.off(); apptRef = null; }
-  data.appointments = [];
-  showPortal();
+  const text = `Appointment request\nName: ${name}\nPhone: ${phone}\nDate: ${date}\nTime: ${time}\nReason: ${reason}`;
+  window.open(waLink(text), "_blank", "noopener");
+  msg.className = "msg ok"; msg.textContent = tt.ok;
+  e.target.reset();
 }
 
-/* ==================== ADMIN ==================== */
-const SECTIONS = [
-  ['clinic', 'Clinic Profile'], ['doctor', 'Doctor Info'], ['welcome', 'Welcome & Photos'],
-  ['treatments', 'Treatment Catalog'], ['appointments', 'Appointment Requests'], ['hours', 'Opening Hours'],
-  ['contact', 'Contact & WhatsApp'], ['announcements', 'Announcements'], ['socials', 'Social Media'],
-  ['language', 'Language'], ['qr', 'QR Code'], ['security', 'Security & Backup']
-];
-function showAdmin(section) {
-  if (!isDoctor()) return showAdminLogin();
-  adminSection = section;
-  document.getElementById('portal').classList.add('hidden-view');
-  document.getElementById('adminLogin').classList.add('hidden-view');
-  document.getElementById('admin').classList.remove('hidden-view');
-  document.getElementById('adminNav').innerHTML = SECTIONS.map(([k, n]) =>
-    `<button class="btn ${k === section ? 'btn-primary' : 'btn-ghost'} text-sm text-left whitespace-nowrap" onclick="showAdmin('${k}')">${n}</button>`).join('');
-  renderSection(section);
-}
-function field(label, id, val, type = 'text') {
-  return `<div class="field"><label>${label}</label><input id="${id}" type="${type}" value="${esc(val)}"></div>`;
-}
-function area(label, id, val) {
-  return `<div class="field"><label>${label}</label><textarea id="${id}" rows="3">${esc(val)}</textarea></div>`;
-}
-function bar(saveFn, cancelSection) {
-  return `<div class="flex gap-2 pt-2"><button class="btn btn-primary" onclick="${saveFn}">Save</button>
-          <button class="btn btn-ghost" onclick="showAdmin('${cancelSection}')">Cancel</button></div>`;
-}
-function panel(title, html) { return `<div class="card p-5"><h2 class="text-lg font-bold mb-3">${title}</h2>${html}</div>`; }
-
-function renderSection(s) {
-  const body = document.getElementById('adminBody');
-  const c = data.clinic, d = data.doctor, w = data.welcome;
-  const map = {
-    clinic: () => panel('Clinic Profile',
-      field('Clinic name', 'c_name', c.name) +
-      field('Logo image URL (or leave blank)', 'c_logo', c.logo) +
-      field('Website address (paste after you publish)', 'c_site', c.siteUrl) +
-      bar('saveClinic()', 'clinic')),
-    doctor: () => panel('Doctor Information',
-      field('Doctor name', 'd_name', d.name) + field('Qualifications', 'd_quals', d.quals) +
-      field('Specialization', 'd_spec', d.spec) + field('Experience', 'd_exp', d.exp) +
-      field('Profile photo URL', 'd_photo', d.photo) + area('Introduction', 'd_intro', d.intro) +
-      area('Clinic photo URLs (one per line)', 'd_gallery', (d.gallery || []).join('\n')) +
-      bar('saveDoctor()', 'doctor')),
-    welcome: () => panel('Welcome & Photos',
-      field('Welcome title', 'w_title', w.title) + area('Welcome text', 'w_intro', w.intro) +
-      field('Clinic photo URL', 'w_photo', w.photo) + bar('saveWelcome()', 'welcome')),
-    treatments: () => panel('Treatment Catalog',
-      `<div class="space-y-3">${data.treatments.map((tr, i) => `
-        <div class="border rounded-lg p-3">
-          ${field('Name', 'tn' + i, tr.name)}${field('Short description', 'td' + i, tr.desc)}
-          ${area('Detailed information', 'tdt' + i, tr.detail)}${field('Fee (optional)', 'tf' + i, tr.fee)}
-          ${field('Image URL', 'ti' + i, tr.image)}
-          <button class="btn btn-danger text-sm" onclick="deleteTreatment(${i})">Delete</button>
-        </div>`).join('')}</div>
-       <div class="flex gap-2 mt-3 flex-wrap">
-         <button class="btn btn-ghost" onclick="addTreatment()">+ Add treatment</button>
-         <button class="btn btn-primary" onclick="saveTreatments()">Save</button>
-         <button class="btn btn-ghost" onclick="showAdmin('treatments')">Cancel</button>
-       </div>`),
-    appointments: () => {
-      const list = data.appointments || [];
-      return panel('Appointment Requests',
-        (list.length ? `<div class="space-y-2">${list.slice().reverse().map(a => `
-          <div class="border rounded p-3 text-sm"><b>${esc(a.name)}</b> — ${esc(a.phone)}<br>
-          ${esc(a.date)} ${esc(a.time)} · ${esc(a.treatment)}<br>${esc(a.msg)}
-          <div class="mt-2 flex gap-2 flex-wrap">
-            <a class="btn btn-wa text-sm" target="_blank" href="${waLink('Dear ' + a.name + ', your appointment on ' + a.date + ' at ' + a.time + ' is CONFIRMED. - ' + data.clinic.name)}">Confirm on WhatsApp</a>
-            <a class="btn btn-ghost text-sm" target="_blank" href="${waLink('Dear ' + a.name + ', the requested time is not available. Please suggest another time. - ' + data.clinic.name)}">Reschedule</a>
-            <button class="btn btn-danger text-sm" onclick="deleteAppt('${esc(a.id)}')">Delete</button>
-          </div></div>`).join('')}</div>` : '<p class="text-sm text-slate-500">No requests yet.</p>') +
-        `<p class="text-xs text-slate-500 mt-3">Requests are private and visible only to you after login.</p>`);
-    },
-    hours: () => panel('Opening Hours',
-      `<div class="space-y-2">${c.hours.map((h, i) => `
-        <div class="grid grid-cols-12 gap-2 items-center text-sm">
-          <span class="col-span-3">${h.day}</span>
-          <label class="col-span-3 flex items-center gap-1 !mb-0"><input type="checkbox" id="hc${i}" ${h.closed ? 'checked' : ''} class="!w-auto"> Closed</label>
-          <input class="col-span-3" id="ho${i}" type="time" value="${h.open}">
-          <input class="col-span-3" id="hcl${i}" type="time" value="${h.close}">
-        </div>`).join('')}</div>` + bar('saveHours()', 'hours')),
-    contact: () => panel('Contact & WhatsApp',
-      field('Phone (display)', 'k_phone', c.phone) +
-      field('WhatsApp number (country code, no +, e.g. 923001234567)', 'k_wa', c.whatsapp) +
-      field('Google Maps link', 'k_map', c.mapLink) + area('Address', 'k_addr', c.address) +
-      bar('saveContact()', 'contact')),
-    announcements: () => panel('Announcements',
-      `<div class="space-y-2">${data.announcements.map((a, i) => `
-        <div class="border rounded p-3">${field('Date (optional)', 'ad' + i, a.date)}${area('Text', 'at' + i, a.text)}
-        <button class="btn btn-danger text-sm" onclick="deleteAnn(${i})">Delete</button></div>`).join('')}</div>
-       <div class="flex gap-2 mt-3 flex-wrap">
-         <button class="btn btn-ghost" onclick="addAnn()">+ Add announcement</button>
-         <button class="btn btn-primary" onclick="saveAnn()">Save</button>
-         <button class="btn btn-ghost" onclick="showAdmin('announcements')">Cancel</button>
-       </div>`),
-    socials: () => panel('Social Media Links',
-      field('Facebook', 's_facebook', data.socials.facebook) + field('Instagram', 's_instagram', data.socials.instagram) +
-      field('YouTube', 's_youtube', data.socials.youtube) + field('TikTok', 's_tiktok', data.socials.tiktok) +
-      field('Website', 's_website', data.socials.website) + field('Other link', 's_other', data.socials.other) +
-      bar('saveSocials()', 'socials')),
-    language: () => panel('Language',
-      `<p class="text-sm mb-2">Visitors choose English or اردو with the button on the website. Set which language new visitors see first:</p>
-       <div class="flex gap-2"><button class="btn btn-primary" onclick="setDefaultLang('en')">Default: English</button>
-       <button class="btn btn-primary" onclick="setDefaultLang('ur')">Default: اردو</button></div>`),
-    qr: () => panel('QR Code',
-      `<p class="text-sm mb-2">This QR opens: <b>${esc(siteUrl())}</b></p>
-       <p class="text-xs text-slate-500 mb-2">Set the Website address in Clinic Profile to keep the QR on your permanent link.</p>
-       <div id="adminQr" class="inline-block bg-white p-2"></div>
-       <div class="flex gap-2 mt-3"><button class="btn btn-primary" onclick="downloadQR()">Download</button><button class="btn btn-ghost" onclick="printQR()">Print</button></div>`),
-    security: () => panel('Security & Backup',
-      field('New password (at least 6 characters)', 'p_new', '', 'password') +
-      `<div class="flex gap-2 mb-6"><button class="btn btn-primary" onclick="savePassword()">Change password</button></div>
-       <h3 class="font-bold mb-2">Backup & restore</h3>
-       <p class="text-sm mb-2">Download a backup file regularly. Restore loads a backup into the shared website.</p>
-       <div class="flex gap-2 flex-wrap">
-         <button class="btn btn-primary" onclick="exportBackup()">Download backup</button>
-         <label class="btn btn-ghost">Restore file<input type="file" accept="application/json" class="hidden" onchange="importBackup(event)"></label>
-       </div>`)
-  };
-  body.innerHTML = map[s] ? map[s]() : '';
-  if (s === 'qr') new QRCode(document.getElementById('adminQr'), { text: siteUrl(), width: 160, height: 160 });
+function makeQR(){
+  const el = $("#qr"); el.innerHTML = "";
+  try{
+    new QRCode(el, {text: location.href.split("#")[0].split("?")[0] || "https://example.com", width: 200, height: 200});
+  }catch(e){ el.textContent = "QR"; }
 }
 
-/* ---- save handlers ---- */
-function saveClinic() {
-  data.clinic.name = v('c_name') || data.clinic.name;
-  data.clinic.logo = v('c_logo'); data.clinic.siteUrl = v('c_site');
-  saveData(); showAdmin('clinic');
-}
-function saveDoctor() {
-  data.doctor.name = v('d_name'); data.doctor.quals = v('d_quals'); data.doctor.spec = v('d_spec');
-  data.doctor.exp = v('d_exp'); data.doctor.photo = v('d_photo'); data.doctor.intro = document.getElementById('d_intro').value;
-  data.doctor.gallery = document.getElementById('d_gallery').value.split('\n').map(s => s.trim()).filter(Boolean);
-  saveData(); showAdmin('doctor');
-}
-function saveWelcome() {
-  data.welcome.title = v('w_title'); data.welcome.intro = document.getElementById('w_intro').value;
-  data.welcome.photo = v('w_photo'); saveData(); showAdmin('welcome');
-}
-function addTreatment() {
-  data.treatments.push({ id: 't' + Date.now(), name: 'New treatment', desc: '', detail: '', fee: '', image: '' });
-  saveData('Added'); renderSection('treatments');
-}
-function saveTreatments() {
-  data.treatments.forEach((tr, i) => {
-    tr.name = v('tn' + i); tr.desc = v('td' + i); tr.detail = document.getElementById('tdt' + i).value;
-    tr.fee = v('tf' + i); tr.image = v('ti' + i);
-  });
-  saveData(); showAdmin('treatments');
-}
-function deleteTreatment(i) {
-  if (!confirm('Delete this treatment?')) return;
-  data.treatments.splice(i, 1); saveData('Deleted'); renderSection('treatments');
-}
-function deleteAppt(id) {
-  if (!confirm('Delete this request?')) return;
-  if (db) db.ref('appointments/' + id).remove().then(() => toast('Deleted')).catch(() => toast('Not allowed'));
-}
-function saveHours() {
-  data.clinic.hours.forEach((h, i) => {
-    h.closed = document.getElementById('hc' + i).checked;
-    h.open = document.getElementById('ho' + i).value; h.close = document.getElementById('hcl' + i).value;
-  });
-  saveData(); showAdmin('hours');
-}
-function saveContact() {
-  data.clinic.phone = v('k_phone'); data.clinic.whatsapp = v('k_wa').replace(/[^0-9]/g, '');
-  data.clinic.mapLink = v('k_map'); data.clinic.address = document.getElementById('k_addr').value;
-  saveData(); showAdmin('contact');
-}
-function addAnn() { data.announcements.push({ id: 'a' + Date.now(), date: '', text: '' }); saveData('Added'); renderSection('announcements'); }
-function deleteAnn(i) { data.announcements.splice(i, 1); saveData('Deleted'); renderSection('announcements'); }
-function saveAnn() {
-  data.announcements.forEach((a, i) => { a.date = v('ad' + i); a.text = document.getElementById('at' + i).value; });
-  saveData(); showAdmin('announcements');
-}
-function saveSocials() {
-  ['facebook', 'instagram', 'youtube', 'tiktok', 'website', 'other'].forEach(k => data.socials[k] = v('s_' + k));
-  saveData(); showAdmin('socials');
-}
-function setDefaultLang(l) { data.lang = l; saveData('Default language set'); }
-async function savePassword() {
-  const p = v('p_new');
-  if (p.length < 6) return toast('Password must be at least 6 characters');
-  try { await auth.currentUser.updatePassword(p); toast('Password changed'); document.getElementById('p_new').value = ''; }
-  catch (e) { toast('Log out and log in again, then change password'); }
-}
-function exportBackup() {
-  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
-  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-  a.download = 'clinic-backup-' + new Date().toISOString().slice(0, 10) + '.json'; a.click();
-}
-function importBackup(e) {
-  const file = e.target.files[0]; if (!file) return;
-  const r = new FileReader();
-  r.onload = () => {
-    try {
-      const incoming = JSON.parse(r.result);
-      data = Object.assign(structuredClone(DEFAULT_DATA), incoming);
-      data.appointments = [];
-      saveData('Restored'); showAdmin('security');
-    } catch (err) { toast('Invalid backup file'); }
-  };
-  r.readAsText(file);
+/* ---------- admin ---------- */
+const TABS = {clinic:"Clinic",treatments:"Treatments",schedule:"Timings & Slots",announce:"Announcements",social:"Social Media",publish:"Save & Publish"};
+const getPath = p => p.split(".").reduce((o, x) => o?.[x], draft);
+function setPath(p, val){ const k = p.split("."), last = k.pop(); let o = draft; for(const x of k) o = o[x]; o[last] = val; }
+const fld = (p, label, area) => area
+  ? `<label class="full">${label}<textarea data-path="${p}">${esc(getPath(p) ?? "")}</textarea></label>`
+  : `<label>${label}<input data-path="${p}" value="${esc(getPath(p) ?? "")}"></label>`;
+const listFld = (key, label, hint) => `<label class="full">${label}<textarea data-list="${key}">${esc((draft[key] || []).join("\n"))}</textarea><span class="mu">${hint}</span></label>`;
+
+function adminBody(){
+  if(tab === "clinic") return `<div class="fields">
+    ${fld("clinic.nameEn","Clinic name (English)")}${fld("clinic.nameUr","Clinic name (Urdu)")}
+    ${fld("clinic.doctorEn","Doctor name (English)")}${fld("clinic.doctorUr","Doctor name (Urdu)")}
+    ${fld("clinic.qualEn","Qualifications (English)")}${fld("clinic.qualUr","Qualifications (Urdu)")}
+    ${fld("clinic.aboutEn","About / intro (English)",1)}${fld("clinic.aboutUr","About / intro (Urdu)",1)}
+    ${fld("clinic.address","Address",1)}${fld("clinic.phone","Phone (shown to patients)")}
+    ${fld("clinic.whatsapp","WhatsApp number with country code, no + (e.g. 923368553719)")}${fld("clinic.email","Email")}
+    ${fld("clinic.mapUrl","Google Maps link")}${fld("adminPin","Admin PIN")}
+  </div>`;
+
+  if(tab === "treatments") return `
+    ${draft.treatments.map((x, i) => `
+      <div class="tr-edit">
+        <div class="row"><b>#${i + 1}</b><button class="btn danger sm" data-act="del" data-i="${i}">Delete</button></div>
+        <div class="fields">
+          ${fld(`treatments.${i}.titleEn`,"Title (English)")}${fld(`treatments.${i}.titleUr`,"Title (Urdu)")}
+          ${fld(`treatments.${i}.price`,"Fee / price")}${fld(`treatments.${i}.icon`,"Icon emoji (used when there is no photo)")}
+          ${fld(`treatments.${i}.descEn`,"Description (English)",1)}${fld(`treatments.${i}.descUr`,"Description (Urdu)",1)}
+          ${fld(`treatments.${i}.detailsEn`,"More details (English, optional)",1)}${fld(`treatments.${i}.detailsUr`,"More details (Urdu, optional)",1)}
+          ${fld(`treatments.${i}.image`,"Photo web link (optional)",1)}
+        </div>
+        <label>Or upload a photo (under 400 KB works best)<input type="file" accept="image/*" data-img="${i}"></label>
+        ${x.image ? `<img class="thumb" src="${esc(x.image)}" alt=""><div><button class="btn ghost sm" data-act="clearimg" data-i="${i}">Remove photo</button></div>` : ""}
+      </div>`).join("")}
+    <button class="btn" data-act="add">+ Add treatment</button>`;
+
+  if(tab === "schedule") return `<div class="fields">
+    ${listFld("timings","Clinic timings, one per line","Format: Days | Hours   e.g. Monday – Saturday | 9:00 AM – 9:00 PM")}
+    ${listFld("slots","Appointment time slots, one per line","These appear in the booking form.")}
+  </div>`;
+
+  if(tab === "announce") return `<div class="fields">${listFld("announcements","Announcements, one per line","Format: English | اردو   (empty list hides this section)")}</div>`;
+
+  if(tab === "social") return `<div class="fields">
+    ${fld("social.facebook","Facebook link")}${fld("social.instagram","Instagram link")}
+    ${fld("social.youtube","YouTube link")}${fld("social.tiktok","TikTok link")}
+    ${fld("social.x","X (Twitter) link")}${fld("social.linkedin","LinkedIn link")}
+  </div>`;
+
+  return `
+    <h3>How to publish your changes</h3>
+    <ol class="mu">
+      <li>Press <b>Download data.json</b>.</li>
+      <li>On GitHub, click <b>Add file → Upload files</b>, upload the new data.json and choose to replace the old one.</li>
+      <li>Wait 1–2 minutes, then refresh the website.</li>
+    </ol>
+    <p><button class="btn" data-act="download">⬇ Download data.json</button></p>
+    <p><label class="btn ghost" style="display:inline-flex">📂 Import data.json<input type="file" accept="application/json" data-import hidden></label></p>
+    <p><button class="btn danger" data-act="reset">Discard my draft (go back to published)</button></p>
+    <p class="mu">To preview your draft on the website, add <b>?preview</b> to the address.</p>`;
 }
 
-/* ==================== LIVE SYNC ==================== */
-function startSync() {
-  // Public content: everyone reads, only doctor writes.
-  db.ref('site').on('value', snap => {
-    const val = snap.val() || {};
-    data = Object.assign(structuredClone(DEFAULT_DATA), val);
-    data.appointments = [];
-    if (!localStorage.getItem('lang')) lang = data.lang || 'en';
-    applyLang(); renderPortal();
-    if (isDoctor() && document.getElementById('admin').classList.contains('hidden-view') === false && adminSection === 'appointments') {
-      renderSection('appointments');
-    }
-  });
-  document.getElementById('setupBanner').classList.add('hidden');
-}
-
-function watchAppointments() {
-  if (apptRef) return;
-  apptRef = db.ref('appointments');
-  apptRef.on('value', snap => {
-    const val = snap.val() || {};
-    data.appointments = Object.entries(val).map(([id, a]) => Object.assign({ id }, a));
-    if (adminSection === 'appointments' && isDoctor()) renderSection('appointments');
-  }, () => toast('Could not load requests'));
-}
-
-if (CONFIGURED) {
-  auth.onAuthStateChanged(user => {
-    if (user) watchAppointments();
-    else if (apptRef) { apptRef.off(); apptRef = null; data.appointments = []; }
-  });
-  startSync();
-} else {
-  document.getElementById('setupBanner').classList.remove('hidden');
-}
-
-/* ==================== INSTALL AS APP ==================== */
-let deferredInstall = null;
-const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-
-// Android / Chrome / Edge: browser offers install, we show our button
-window.addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  deferredInstall = e;
-  if (!isStandalone) document.getElementById('installBtn').classList.remove('hidden');
-});
-window.addEventListener('appinstalled', () => {
-  deferredInstall = null;
-  document.getElementById('installBtn').classList.add('hidden');
-  toast('App installed on your home screen');
-});
-
-async function installApp() {
-  if (deferredInstall) {
-    deferredInstall.prompt();
-    await deferredInstall.userChoice;
-    deferredInstall = null;
-    document.getElementById('installBtn').classList.add('hidden');
+function renderAdmin(){
+  const root = $("#adminRoot");
+  if(!authed){
+    root.innerHTML = `<div class="card login"><h2>Admin login</h2>
+      <input id="pin" type="password" inputmode="numeric" placeholder="PIN">
+      <button class="btn" data-act="login" type="button">Login</button>
+      <p id="pinMsg" class="msg err"></p></div>`;
     return;
   }
-  // iPhone / iPad: browsers do not allow an install button, so show the steps
-  if (isIOS) {
-    alert('To install on iPhone:\n\n1. Tap the Share button (square with arrow) at the bottom of Safari.\n2. Scroll down and tap "Add to Home Screen".\n3. Tap "Add".');
-  } else {
-    alert('To install: open the browser menu (⋮ or the install icon in the address bar) and choose "Install app" or "Add to Home screen".');
+  const tabs = Object.entries(TABS).map(([k, val]) => `<button class="tab ${tab === k ? "on" : ""}" data-tab="${k}">${val}</button>`).join("");
+  root.innerHTML = `<div class="card"><div class="tabs">${tabs}</div>
+    <p class="mu">Changes are saved as a draft on this device. Patients see them only after you publish.</p></div>
+    <div class="card">${adminBody()}</div>
+    <p class="center"><a href="#">← Back to website</a></p>`;
+}
+
+function route(){
+  const admin = location.hash === "#admin";
+  $("#portal").hidden = admin;
+  $("#fab").hidden = admin;
+  $("#adminRoot").hidden = !admin;
+  if(admin) renderAdmin();
+}
+
+/* ---------- install app ---------- */
+let deferredPrompt;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const isStandalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if(!isStandalone && isIOS) $("#iosHelp").style.display = "block";
+if(!isStandalone && !isIOS) $("#installBtn").hidden = false;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); deferredPrompt = e; $("#installBtn").hidden = false;
+});
+function installApp(){
+  if(isIOS){ const h = $("#iosHelp"); h.style.display = h.style.display === "none" ? "block" : "none"; return; }
+  if(!deferredPrompt){ alert("Open this page in Chrome and tap the menu (⋮) → Install app."); return; }
+  deferredPrompt.prompt(); deferredPrompt = null;
+}
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const t = e.target;
+  if(t.id === "langBtn"){
+    lang = lang === "en" ? "ur" : "en";
+    localStorage.setItem("clinic_lang", lang);
+    render(); return;
   }
-}
+  if(t.dataset && t.dataset.svc){ const r = $("#bReason"); if(r) r.value = t.dataset.svc; return; }
+  if(t.dataset && t.dataset.tab){ tab = t.dataset.tab; renderAdmin(); return; }
+  const a = t.dataset && t.dataset.act;
+  if(!a) return;
+  if(a === "login"){
+    if($("#pin").value === (draft.adminPin || "1234")){ authed = true; renderAdmin(); }
+    else $("#pinMsg").textContent = "Wrong PIN";
+  }
+  if(a === "add"){
+    draft.treatments.push({id:"t" + Date.now(), titleEn:"New treatment", titleUr:"", price:"", icon:"🩺", image:"", descEn:"", descUr:"", detailsEn:"", detailsUr:""});
+    saveDraft(); renderAdmin();
+  }
+  if(a === "del"){
+    if(confirm("Delete this treatment?")){ draft.treatments.splice(+t.dataset.i, 1); saveDraft(); renderAdmin(); }
+  }
+  if(a === "clearimg"){ draft.treatments[+t.dataset.i].image = ""; saveDraft(); renderAdmin(); }
+  if(a === "download"){
+    const blob = new Blob([JSON.stringify(draft, null, 2)], {type:"application/json"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url; link.download = "data.json"; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+  if(a === "reset"){
+    if(confirm("Discard all unpublished changes?")){ draft = structuredClone(pub); saveDraft(); renderAdmin(); }
+  }
+});
 
-// iPhone: no install event exists, so show the button with steps
-if (isIOS && !isStandalone) document.getElementById('installBtn').classList.remove('hidden');
+document.addEventListener("input", e => {
+  const el = e.target;
+  if(el.dataset.path){ setPath(el.dataset.path, el.value); saveDraft(); }
+  else if(el.dataset.list){
+    draft[el.dataset.list] = el.value.split("\n").map(s => s.trim()).filter(Boolean);
+    saveDraft();
+  }
+});
 
-// Register the service worker (required for installing). Failure is harmless.
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
-}
+document.addEventListener("change", e => {
+  const el = e.target;
+  if(el.dataset.img !== undefined && el.files[0]){
+    const f = el.files[0];
+    if(f.size > 400 * 1024){ alert("This photo is large. Use a photo under 400 KB, or paste a web link instead."); return; }
+    const reader = new FileReader();
+    reader.onload = () => { draft.treatments[+el.dataset.img].image = reader.result; saveDraft(); renderAdmin(); };
+    reader.readAsDataURL(f);
+  }
+  if(el.dataset.import !== undefined && el.files[0]){
+    const reader = new FileReader();
+    reader.onload = () => {
+      try{
+        draft = {...structuredClone(DEFAULT), ...JSON.parse(reader.result)};
+        saveDraft(); renderAdmin(); alert("File loaded as your draft.");
+      }catch(err){ alert("This file is not a valid data.json."); }
+    };
+    reader.readAsText(el.files[0]);
+  }
+});
 
-applyLang();
-renderPortal();
-showPortal();
+$("#qrDl").addEventListener("click", () => {
+  const img = document.querySelector("#qr img"), cv = document.querySelector("#qr canvas");
+  const src = img ? img.src : (cv ? cv.toDataURL("image/png") : null);
+  if(!src) return;
+  const a = document.createElement("a"); a.href = src; a.download = "clinic-qr.png"; a.click();
+});
+
+window.addEventListener("hashchange", route);
+boot();
 </script>
 </body>
 </html>
