@@ -10,6 +10,14 @@
 <meta name="apple-mobile-web-app-title" content="Life Care Clinic">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="description" content="Life Care Homeopathic Hospital, Mingora. Dr. Iftikhar Ahmad (D.H.M.S, R.H.M.P.) offers homeopathic treatment for infertility, PCOS, anxiety, diabetes and more. Book an appointment on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Life Care Homeopathic Hospital">
+<meta property="og:title" content="Life Care Homeopathic Hospital – Dr Iftikhar Ahmad">
+<meta property="og:description" content="Book appointments and contact Dr Iftikhar Ahmad, D.H.M.S – R.H.M.P. Islamabad, on WhatsApp.">
+<meta property="og:image" content="https://bazqais6-cloud.github.io/Doctor/preview.png">
+<meta property="og:url" content="https://bazqais6-cloud.github.io/Doctor/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bazqais6-cloud.github.io/Doctor/preview.png">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -47,7 +55,7 @@
   <header class="bg-white shadow-sm sticky top-0 z-40">
     <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <img id="h-logo" class="w-12 h-12 rounded-lg object-cover hidden" alt="">
+        <img id="h-logo" src="logo.jpg" alt="Life Care logo" class="w-12 h-12 rounded-lg object-contain bg-white" onerror="this.style.display='none'">
         <div class="min-w-0">
           <div id="h-clinic" class="font-bold text-teal-700 truncate text-lg"></div>
           <div id="h-doctor" class="text-xs text-slate-500 truncate"></div>
@@ -63,11 +71,9 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-4 py-6 space-y-8">
-    <section class="card overflow-hidden md:flex">
-      <div class="md:w-1/2 h-56 md:h-auto bg-teal-100">
-        <img id="w-photo" class="photo hidden" alt="">
-      </div>
-      <div class="p-6 md:w-1/2 flex flex-col justify-center">
+    <section class="card overflow-hidden">
+      <img id="w-photo" src="banner.jpg" alt="Dr. Iftikhar Ahmad – Life Care Homeopathic Hospital" class="w-full h-auto block" onerror="this.style.display='none'">
+      <div class="p-6">
         <h1 id="w-welcome" class="text-2xl font-bold text-teal-800 mb-2"></h1>
         <p id="w-intro" class="text-slate-600 mb-4 whitespace-pre-line"></p>
         <div class="flex flex-wrap gap-2">
@@ -192,7 +198,7 @@
 <div id="toast" class="toast"></div>
 
 <script>
-/* ==================== FIREBASE SETTINGS (paste yours here) ==================== */
+/* ==================== FIREBASE SETTINGS ==================== */
 const FIREBASE_CONFIG = {
   apiKey: "AIzaSyDy2BrH7WikjqvfmPM8ZDePloq0hXuYom4",
   authDomain: "doctor-h-clinic.firebaseapp.com",
@@ -215,8 +221,10 @@ if (CONFIGURED) {
 const DEFAULT_DATA = {
   lang: 'en',
   clinic: {
-    name: 'Doctor Clinic', logo: '', address: '123 Main Street, City',
-    phone: '+92 300 0000000', whatsapp: '923000000000', mapLink: 'https://maps.google.com/?q=clinic',
+    name: 'Life Care Homeopathic Hospital & Research Centre', logo: '',
+    address: 'Opposite Government Girls High School, Haji Baba, Mingora, Swat',
+    phone: '+92 347 3453637', whatsapp: '923368553719',
+    mapLink: 'https://maps.google.com/?q=Life+Care+Homeopathic+Hospital+Mingora',
     hours: [
       { day: 'Monday', open: '09:00', close: '17:00', closed: false },
       { day: 'Tuesday', open: '09:00', close: '17:00', closed: false },
@@ -226,14 +234,21 @@ const DEFAULT_DATA = {
       { day: 'Saturday', open: '09:00', close: '13:00', closed: false },
       { day: 'Sunday', open: '', close: '', closed: true }
     ],
-    siteUrl: ''
+    siteUrl: 'https://bazqais6-cloud.github.io/Doctor/'
   },
-  doctor: { name: 'Dr. Full Name', quals: 'MBBS, FCPS', spec: 'General Physician', exp: '15 years experience', intro: '', photo: '', gallery: [] },
-  welcome: { title: 'Welcome to our clinic', intro: '', photo: '' },
+  doctor: { name: 'Dr. Iftikhar Ahmad', quals: 'D.H.M.S – R.H.M.P. Islamabad', spec: 'Homeopathy', exp: '', intro: '', photo: '', gallery: [] },
+  welcome: { title: 'Welcome to Life Care Homeopathic Hospital', intro: 'Quality homeopathic healthcare for you and your family. Book an appointment online or message us on WhatsApp.', photo: '' },
   treatments: [],
   announcements: [],
   socials: { facebook: '', instagram: '', youtube: '', tiktok: '', website: '', other: '' }
 };
+
+// Shown only on the very first visit, before anything is saved in Firebase
+const SAMPLE_TREATMENTS = [
+  { id: 's1', name: 'Infertility', desc: 'A condition in which a couple is unable to achieve pregnancy after 12 months of regular, unprotected intercourse. It can affect both men and women and may have several treatable causes.', detail: '', fee: '', image: '' },
+  { id: 's2', name: 'Anxiety', desc: 'A common mental health condition that causes excessive worry, fear, nervousness or stress. With proper care and treatment, anxiety can be managed.', detail: '', fee: '', image: '' },
+  { id: 's3', name: 'Diabetes', desc: 'A long-term condition in which blood sugar becomes too high. With proper treatment, healthy eating and regular monitoring, it can be managed effectively.', detail: '', fee: '', image: '' }
+];
 
 const I18N = {
   en: {
@@ -264,8 +279,21 @@ const I18N = {
   }
 };
 
-let data = structuredClone(DEFAULT_DATA);
-data.appointments = [];
+// Merge saved data over defaults, so a partly filled record never breaks the page
+function mergeData(val) {
+  val = val || {};
+  const out = Object.assign(structuredClone(DEFAULT_DATA), val);
+  out.clinic = Object.assign(structuredClone(DEFAULT_DATA.clinic), val.clinic || {});
+  out.doctor = Object.assign(structuredClone(DEFAULT_DATA.doctor), val.doctor || {});
+  out.welcome = Object.assign(structuredClone(DEFAULT_DATA.welcome), val.welcome || {});
+  out.socials = Object.assign(structuredClone(DEFAULT_DATA.socials), val.socials || {});
+  out.treatments = Array.isArray(val.treatments) ? val.treatments : (val.treatments ? Object.values(val.treatments) : []);
+  out.announcements = Array.isArray(val.announcements) ? val.announcements : (val.announcements ? Object.values(val.announcements) : []);
+  out.appointments = [];
+  return out;
+}
+
+let data = mergeData({});
 let lang = localStorage.getItem('lang') || 'en';
 let adminSection = 'clinic';
 let apptRef = null;
@@ -313,16 +341,22 @@ function renderPortal() {
   const c = data.clinic, d = data.doctor, w = data.welcome;
   document.getElementById('h-clinic').textContent = c.name;
   document.getElementById('h-doctor').textContent = d.name + (d.quals ? ' — ' + d.quals : '');
+
+  // Logo: uses logo.jpg unless the doctor sets another image in the admin panel
   const logo = document.getElementById('h-logo');
-  if (c.logo) { logo.src = c.logo; logo.classList.remove('hidden'); } else logo.classList.add('hidden');
+  logo.src = c.logo || 'logo.jpg';
+  logo.style.display = '';
 
   const wa = waLink('Hello, I would like to contact ' + c.name + '.');
   ['h-wa', 'w-wa', 'fabWa'].forEach(id => document.getElementById(id).href = wa);
 
   document.getElementById('w-welcome').textContent = w.title;
   document.getElementById('w-intro').textContent = w.intro;
+
+  // Banner: uses banner.jpg unless the doctor sets another image in the admin panel
   const wp = document.getElementById('w-photo');
-  if (w.photo) { wp.src = w.photo; wp.classList.remove('hidden'); } else wp.classList.add('hidden');
+  wp.src = w.photo || 'banner.jpg';
+  wp.style.display = '';
 
   const ann = (data.announcements || []).filter(a => a.text);
   document.getElementById('announcementsSec').classList.toggle('hidden', ann.length === 0);
@@ -335,7 +369,7 @@ function renderPortal() {
       <div class="p-4 flex flex-col flex-1">
         <h3 class="font-bold text-lg">${esc(tr.name)}</h3>
         <p class="text-sm text-slate-600 mb-2">${esc(tr.desc)}</p>
-        <details class="text-sm text-slate-700 mb-2"><summary class="cursor-pointer text-teal-700">${t('viewDetails')}</summary><p class="mt-1 whitespace-pre-line">${esc(tr.detail)}</p></details>
+        ${tr.detail ? `<details class="text-sm text-slate-700 mb-2"><summary class="cursor-pointer text-teal-700">${t('viewDetails')}</summary><p class="mt-1 whitespace-pre-line">${esc(tr.detail)}</p></details>` : ''}
         ${tr.fee ? `<div class="text-sm font-semibold mb-3">${t('fee')}: ${esc(tr.fee)}</div>` : '<div class="mb-3"></div>'}
         <button class="btn btn-primary mt-auto" onclick="goBook('${esc(tr.name)}')">${t('bookFor')}</button>
       </div>
@@ -356,9 +390,9 @@ function renderPortal() {
   document.getElementById('d-gallery').innerHTML = (d.gallery || []).map(g => `<div class="h-24 rounded overflow-hidden"><img class="photo" src="${esc(g)}" alt=""></div>`).join('');
 
   document.getElementById('c-address').textContent = c.address;
-  const ph = document.getElementById('c-phone'); ph.textContent = c.phone; ph.href = 'tel:' + c.phone.replace(/\s/g, '');
+  const ph = document.getElementById('c-phone'); ph.textContent = c.phone; ph.href = 'tel:' + (c.phone || '').replace(/\s/g, '');
   document.getElementById('c-map').href = c.mapLink;
-  document.getElementById('c-hours').innerHTML = c.hours.map(h => `
+  document.getElementById('c-hours').innerHTML = (c.hours || []).map(h => `
     <div class="flex justify-between border-b border-slate-100 py-1"><span>${esc(h.day)}</span>
     <span>${h.closed ? t('closed') : esc(h.open) + ' – ' + esc(h.close)}</span></div>`).join('');
 
@@ -492,7 +526,7 @@ function renderSection(s) {
   const map = {
     clinic: () => panel('Clinic Profile',
       field('Clinic name', 'c_name', c.name) +
-      field('Logo image URL (or leave blank)', 'c_logo', c.logo) +
+      field('Logo image URL (leave blank to use logo.jpg)', 'c_logo', c.logo) +
       field('Website address (paste after you publish)', 'c_site', c.siteUrl) +
       bar('saveClinic()', 'clinic')),
     doctor: () => panel('Doctor Information',
@@ -503,7 +537,7 @@ function renderSection(s) {
       bar('saveDoctor()', 'doctor')),
     welcome: () => panel('Welcome & Photos',
       field('Welcome title', 'w_title', w.title) + area('Welcome text', 'w_intro', w.intro) +
-      field('Clinic photo URL', 'w_photo', w.photo) + bar('saveWelcome()', 'welcome')),
+      field('Banner image URL (leave blank to use banner.jpg)', 'w_photo', w.photo) + bar('saveWelcome()', 'welcome')),
     treatments: () => panel('Treatment Catalog',
       `<div class="space-y-3">${data.treatments.map((tr, i) => `
         <div class="border rounded-lg p-3">
@@ -540,7 +574,7 @@ function renderSection(s) {
         </div>`).join('')}</div>` + bar('saveHours()', 'hours')),
     contact: () => panel('Contact & WhatsApp',
       field('Phone (display)', 'k_phone', c.phone) +
-      field('WhatsApp number (country code, no +, e.g. 923001234567)', 'k_wa', c.whatsapp) +
+      field('WhatsApp number (country code, no +, e.g. 923368553719)', 'k_wa', c.whatsapp) +
       field('Google Maps link', 'k_map', c.mapLink) + area('Address', 'k_addr', c.address) +
       bar('saveContact()', 'contact')),
     announcements: () => panel('Announcements',
@@ -654,9 +688,7 @@ function importBackup(e) {
   const r = new FileReader();
   r.onload = () => {
     try {
-      const incoming = JSON.parse(r.result);
-      data = Object.assign(structuredClone(DEFAULT_DATA), incoming);
-      data.appointments = [];
+      data = mergeData(JSON.parse(r.result));
       saveData('Restored'); showAdmin('security');
     } catch (err) { toast('Invalid backup file'); }
   };
@@ -665,14 +697,14 @@ function importBackup(e) {
 
 /* ==================== LIVE SYNC ==================== */
 function startSync() {
-  // Public content: everyone reads, only doctor writes.
+  // Public content: everyone reads, only the doctor writes.
   db.ref('site').on('value', snap => {
-    const val = snap.val() || {};
-    data = Object.assign(structuredClone(DEFAULT_DATA), val);
-    data.appointments = [];
+    const val = snap.val();
+    // First visit ever (nothing saved yet): show the sample treatments
+    data = mergeData(val === null ? { treatments: SAMPLE_TREATMENTS } : val);
     if (!localStorage.getItem('lang')) lang = data.lang || 'en';
     applyLang(); renderPortal();
-    if (isDoctor() && document.getElementById('admin').classList.contains('hidden-view') === false && adminSection === 'appointments') {
+    if (isDoctor() && !document.getElementById('admin').classList.contains('hidden-view') && adminSection === 'appointments') {
       renderSection('appointments');
     }
   });
